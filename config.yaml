@@ -1,0 +1,29 @@
+name: PrintLib
+version: "1.0.0"
+slug: printlib
+description: Git-backed 3D Print Library for Home Assistant
+url: https://github.com/yourusername/printlib
+arch:
+  - aarch64
+  - amd64
+  - armhf
+  - armv7
+  - i386
+init: false
+ingress: true
+ingress_port: 8000
+panel_icon: mdi:printer-3d-nozzle
+panel_title: PrintLib
+startup: application
+boot: auto
+map:
+  - share:rw
+  - data:rw
+options:
+  log_level: info
+  allow_standalone_auth: false
+schema:
+  log_level: list(debug|info|warning|error)
+  allow_standalone_auth: bool
+ports: {}
+ports_description: {}
